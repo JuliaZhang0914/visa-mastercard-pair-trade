@@ -24,4 +24,4 @@ python make_minutes.py
 python backtest.py
 ```
 
-`download.py` needs a WRDS account with TAQ access and takes over an hour. The data is not included here because it is licensed by WRDS.
+`download.py` needs a WRDS account with TAQ access and takes over an hour. The data is not included here.
